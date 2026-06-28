@@ -289,7 +289,7 @@ export default function App() {
               {isTranscribing && transcribeMode === "short" ? (
                 <><Spinner /> Transcribing…</>
               ) : (
-                <>⚡ Transcribe (Short &lt; 3 min)</>
+                <>⚡ Transcribe (Short &lt; 30 s)</>
               )}
             </button>
 
@@ -301,7 +301,7 @@ export default function App() {
               {isTranscribing && transcribeMode === "long" ? (
                 <><Spinner /> Processing…</>
               ) : (
-                <>🕒 Transcribe (Long &gt; 3 min)</>
+                <>🕒 Transcribe (Long &gt; 30 Sec)</>
               )}
             </button>
           </div>
